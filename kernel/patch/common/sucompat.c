@@ -471,7 +471,7 @@ int su_compat_init()
 
     // default shell
     if (!all_allow_sctx[0]) {
-        strcpy(all_allow_sctx, ALL_ALLOW_SCONTEXT_MAGISK);
+        strcpy(all_allow_sctx, ALL_ALLOW_SCONTEXT_LIZ);
     }
     su_add_allow_uid(2000, 0, all_allow_sctx);
     su_add_allow_uid(0, 0, all_allow_sctx);
